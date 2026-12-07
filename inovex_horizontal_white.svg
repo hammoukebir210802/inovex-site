@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 1526 300"><defs>
+<linearGradient id="gi" gradientUnits="userSpaceOnUse" x1="470" y1="610" x2="1090" y2="110"><stop offset="0" stop-color="#3A0FE6"/><stop offset=".45" stop-color="#0057FF"/><stop offset="1" stop-color="#00F0FF"/></linearGradient>
+<linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="760" y1="420" x2="1080" y2="610"><stop offset="0" stop-color="#0057FF"/><stop offset="1" stop-color="#00EEFF"/></linearGradient>
+<linearGradient id="gx" gradientUnits="userSpaceOnUse" x1="1100" y1="835" x2="1320" y2="672"><stop offset="0" stop-color="#3A0FE6"/><stop offset=".5" stop-color="#0080FF"/><stop offset="1" stop-color="#00F0FF"/></linearGradient>
+<mask id="ring"><rect x="0" y="0" width="1600" height="1100" fill="#fff"/><circle cx="752" cy="390" r="56" fill="#000"/></mask>
+</defs><g transform="scale(0.524) translate(-470,-112)"><g mask="url(#ring)">
+<path d="M575 236 L740 380" stroke="url(#gi)" stroke-width="44" stroke-linecap="butt"/>
+<path d="M530 556 L740 395" stroke="url(#gi)" stroke-width="44"/>
+<polygon points="752,345 908,197 845,155 1088,112 1055,335 992,260 845,390 1085,608 915,608 752,436" fill="url(#gi)"/>
+<polygon points="845,390 1085,608 915,608 752,436 800,392" fill="url(#gl)"/>
+</g>
+<circle cx="568" cy="233" r="57" fill="url(#gi)"/>
+<circle cx="525" cy="560" r="55" fill="url(#gi)"/>
+<circle cx="752" cy="390" r="43" fill="url(#gi)"/></g><g transform="translate(166,-623.5)"><g fill="#F5F7FB">
+<rect x="218" y="672" width="44" height="163"/>
+<polygon points="292,672 330,672 442,778 442,672 486,672 486,835 448,835 336,730 336,835 292,835"/>
+<path fill-rule="evenodd" d="M585 672 H642 C695 672 720 712 720 753 C720 795 695 835 642 835 H585 C532 835 507 795 507 753 C507 712 532 672 585 672 Z M597 709 H630 C657 709 673 728 673 753 C673 779 657 797 630 797 H597 C570 797 553 779 553 753 C553 728 570 709 597 709 Z"/>
+<polygon points="717,672 767,672 820,785 880,672 931,672 840,835 798,835"/>
+<polygon points="943,672 1088,672 1088,707 988,707 988,736 1080,736 1080,770 988,770 988,799 1088,799 1088,835 943,835"/>
+</g>
+<g fill="url(#gx)">
+<polygon points="1102,672 1166,672 1320,835 1254,835"/>
+<polygon points="1250,672 1320,672 1162,835 1100,835"/>
+</g></g></svg>
